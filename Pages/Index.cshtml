@@ -1,0 +1,46 @@
+﻿@page
+@{
+    ViewData["Title"] = "CalcFlow";
+}
+
+<div class="calculator-wrapper">
+    <div class="calculator-card">
+        <!-- Display Screen -->
+        <div class="display-screen">
+            <div class="display" id="display">0</div>
+        </div>
+
+        <!-- Buttons Grid -->
+        <div class="buttons-grid">
+            <!-- Row 1 - Functions -->
+            <button data-action="clear" class="btn btn-func">AC</button>
+            <button data-action="delete" class="btn btn-func">⌫</button>
+            <button data-action="percent" class="btn btn-func">%</button>
+            <button data-operator="divide" class="btn btn-operator">÷</button>
+
+            <!-- Row 2 -->
+            <button data-number="7" class="btn btn-number">7</button>
+            <button data-number="8" class="btn btn-number">8</button>
+            <button data-number="9" class="btn btn-number">9</button>
+            <button data-operator="multiply" class="btn btn-operator">×</button>
+
+            <!-- Row 3 -->
+            <button data-number="4" class="btn btn-number">4</button>
+            <button data-number="5" class="btn btn-number">5</button>
+            <button data-number="6" class="btn btn-number">6</button>
+            <button data-operator="subtract" class="btn btn-operator">−</button>
+
+            <!-- Row 4 -->
+            <button data-number="1" class="btn btn-number">1</button>
+            <button data-number="2" class="btn btn-number">2</button>
+            <button data-number="3" class="btn btn-number">3</button>
+            <button data-operator="add" class="btn btn-operator">+</button>
+
+            <!-- Row 5 -->
+            <button data-number="0" class="btn btn-number btn-zero">0</button>
+            <button data-decimal="." class="btn btn-number">.</button>
+            <button data-action="negate" class="btn btn-func">±</button>
+            <button data-action="equals" class="btn btn-equals">=</button>
+        </div>
+    </div>
+</div>
